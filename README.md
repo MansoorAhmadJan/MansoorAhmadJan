@@ -1,29 +1,18 @@
 # Hi, I'm Mansoor Ahmad Jan 👋
 
-**Computer Science | Cybersecurity & Cloud Security**
-
-I am building a strong foundation in cybersecurity, networking, Linux, cloud computing and software development. My goal is to understand how systems work, how they can be secured, and how to build reliable applications.
-
-## What I'm learning
-
-- Cybersecurity fundamentals 
-- Linux, SQL and networking fundamentals
-- Cloud infrastructure, containerization and secure deployment practices
-- Programming and practical software development
+BS Computer Science student at UET Peshawar, focused on cybersecurity and cloud security. I enjoy building software that helps me understand how systems work and how to secure them.
 
 ## Selected projects
 
 | Project | Description |
 | --- | --- |
-| [Entry-Test Knowledge Vault](https://github.com/MansoorAhmadJan/ENTRY-Test-Vault) | Offline-first educational resource dashboard with search, filtering, study goals and progress tracking. |
-| [IBM Cloud Container Deployment](https://github.com/MansoorAhmadJan/ibm-cloud-container-deployment) | Guided IBM Skills Network lab documenting Docker, Nginx, container registry and IBM Code Engine deployment. |
+| [CTMS](https://github.com/MansoorAhmadJan/THREAT-Mangment-System) | Self-hostable security operations platform with local AI-assisted incident triage. |
+| [Sentinel Lite](https://github.com/MansoorAhmadJan/Sentinel-Lite) | Fine-tuned Qwen3-1.7B model for local, defensive incident triage. |
+| [CraftArchive](https://github.com/MansoorAhmadJan/CraftArchive) | AI-assisted video-to-guide platform for preserving traditional crafts. |
+| [Entry-Test Vault](https://github.com/MansoorAhmadJan/ENTRY-Test-Vault) | Offline-first study resource dashboard with search and progress tracking. |
 
-## Focus
+## Currently learning
 
-Cybersecurity · Cloud Security · Linux · Networking · Software Development
-
-I believe in learning by doing, documenting genuine progress and improving consistently.
-
-## Connect
+Cybersecurity fundamentals, Linux, networking, cloud computing and programming.
 
 [LinkedIn](https://www.linkedin.com/in/mansoor-ahmad-jan-6a64893a5/)
