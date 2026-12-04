@@ -1,6 +1,6 @@
 # Hi, I'm Mansoor Ahmad Jan 👋
 
-BS Computer Science student at UET Peshawar, focused on cybersecurity and cloud security. I enjoy building software that helps me understand how systems work and how to secure them.
+Computer Science student focused on cybersecurity and cloud security, with interests in applied AI/ML and software development. I enjoy building practical projects to understand how systems work and how to secure them.
 
 ## Selected projects
 
@@ -13,6 +13,6 @@ BS Computer Science student at UET Peshawar, focused on cybersecurity and cloud 
 
 ## Currently learning
 
-Cybersecurity fundamentals, Linux, networking, cloud computing and programming.
+Cybersecurity, Linux, networking, cloud computing, programming and applied AI/ML.
 
 [LinkedIn](https://www.linkedin.com/in/mansoor-ahmad-jan-6a64893a5/)
