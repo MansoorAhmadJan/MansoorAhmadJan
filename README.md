@@ -1,6 +1,6 @@
 # Hi, I'm Mansoor Ahmad Jan 👋
 
-Computer Science student focused on cybersecurity and cloud security, with interests in applied AI/ML and software development. I enjoy building practical projects to understand how systems work and how to secure them.
+Computer Science student focused on cybersecurity and cloud security. I enjoy building practical projects to understand how systems work and how to secure them.
 
 ## Selected projects
 
@@ -13,6 +13,6 @@ Computer Science student focused on cybersecurity and cloud security, with inter
 
 ## Currently learning
 
-Cybersecurity, Linux, networking, cloud computing, programming and applied AI/ML.
+Cybersecurity, Linux, networking, and cloud computing.
 
 [LinkedIn](https://www.linkedin.com/in/mansoor-ahmad-jan-6a64893a5/)
